@@ -1,4 +1,4 @@
-# Horas de práctica con R y puntaje en estadística
+H. de práctica con R y puntaje en estadística
 
 Curso:Sistematización y Métodos Estadísticos 
 Docente: Mag. Elmer Leonidas Landeo Alfaro
@@ -32,7 +32,7 @@ R (4.6.1 en esta ejecución) y RStudio. Solo se usa R base, sin paquetes adicion
 
 ## Pasos para reproducir
 1. Clonar el repositorio: File > New Project > Version Control > Git.
-2. Abrir el proyecto en su raíz (archivo `.Rproj`) con una sesión limpia de R.
+2.  Abrir el proyecto desde el archivo `.Rproj`, en su raíz, con una sesión limpia de R.
 3. Ejecutar en la Consola: `source("analisis.R")`
 4. Verificar que se generan en `resultados/`: `resumen.csv`, `dispersion.png`, `correlacion.txt` y `sesion.txt`.
 
@@ -52,15 +52,15 @@ La relación es positiva: a más horas semanales de práctica, mayor puntaje. La
 - Cómo: en Tools > Global Options > Git/SVN se activó la interfaz de control de versiones y RStudio detectó `C:/Program Files/Git/bin/git.exe`. En la pestaña Terminal, `git --version` respondió `git version 2.56.1.windows.2`. Al abrir el proyecto apareció la pestaña Git, con la rama activa `main`.
 
 ## Verificación de reproducibilidad
-- Commit ejecutado en clon nuevo: `[HASH]`
-- Commit final entregado: `[HASH FINAL]`
+- Commit ejecutado en clon nuevo: `[`c7d9888d2a6e721de265a6a8b89f104b3225bb53`]`
+- Commit final entregado: ` último commit de `main` (ver historial del repositorio)`
 - Valores obtenidos: n = 10; r = 0,9406
 
 ## Colaboración (ramas y pull requests)
 - Rama `analisis`: script, datos y `.gitignore`. PR 1: https://github.com/Ariana11castillar/Practica-calificada-4-CASTILLA-ROJAS/pull/1
-- Rama `documentacion`: este README. PR 2: [ENLACE PR 2]
+- Rama `documentacion`: este README. PR 2: https://github.com/Ariana11castillar/Practica-calificada-4-CASTILLA-ROJAS/pull/2
 - Observación del PR 1: `resultados/` aparecía como carpeta sin seguimiento. Se atendió en el commit `177509e`, que la agregó al `.gitignore`.
-- Observación del PR 2: [ESCRIBIR LA OBSERVACIÓN Y CÓMO SE ATENDIÓ]
+- Observación del PR 2: el README debía aclarar que el proyecto se abre desde el `.Rproj` en su raíz y faltaba completar los hashes de verificación. Se atendió completando los hashes tras la prueba en clon nuevo y ajustando los pasos de reproducción.
 
 ## Respuestas individuales — Ariana Castilla Rojas
 **1. ¿Qué información permite repetir el análisis con los mismos datos y qué habría que hacer para estudiar la misma pregunta con datos nuevos?**
